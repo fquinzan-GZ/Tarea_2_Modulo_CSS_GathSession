@@ -1,0 +1,57 @@
+
+.header_container_menu{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    margin-bottom: 100px;
+
+    &-logo{
+        margin-left: 140px;
+        margin-top: 50px;
+        img{
+            width: 30%;
+        }
+    }
+
+    &-options{
+
+        li a.active{
+            border-bottom: $orange solid 3px;
+            }
+
+        a:hover{
+            border-bottom: $orange solid 3px;
+            }
+        a:hover .active{
+            border-bottom: 0px  solid;
+        }
+
+        ul{
+        display: flex;
+        flex-direction: row;
+        list-style: none;
+        justify-content: space-between;
+        margin-top: 50px;
+        margin-right: 200px;
+        position: relative;
+        a{
+            text-decoration: none; 
+            color:$grey;
+            font-size: 15px;
+            line-height: 40px;
+            padding-bottom: 5px;
+        }
+        }
+        }
+
+
+        
+        }
+        
+
+
+    
+
+        
+

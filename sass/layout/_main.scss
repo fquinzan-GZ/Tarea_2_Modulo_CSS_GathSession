@@ -1,0 +1,202 @@
+.hero_container{
+    display: grid;
+    padding-right: 0;
+    margin-right: 0;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+
+    &_content_text{
+        margin-left: 140px;
+        width: 100%;
+        position: relative;
+        h1{
+            width: 75%;
+            color:$white;
+            font-family: $title-font;
+            font-size: 55px;
+            padding-bottom: 40px;
+        }
+        p{
+            color:$grey;
+            width: 70%;
+            font-size: 12px;
+            font-weight: 200;
+            padding-bottom: 50px;
+        }
+    }
+
+    &_content_buttons{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        gap:30px;
+        align-items: center;
+        margin-bottom: 100px;
+        button{
+            background: $pink;
+            padding: 5px 30px;
+            border-radius: 10px 10px 10px 0;
+            border:0px solid $pink;
+            align-content: center;
+            a{
+                background: $pink;
+                text-decoration: none;
+                color:$white;
+                font-weight: 200;
+                font-size: 10px;
+                padding: 0;
+                margin: 0;
+            }
+        }
+        a{
+            color:$white;
+            font-size: 12px;
+        }
+        img{
+            position: absolute;
+            left:220px;
+        }
+    }
+
+    &_content_services{
+        width: 60%;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .hero_content-icon{
+        width: 50%;
+        position: relative;
+        display: flex;
+
+        
+        p{
+            color:$white;
+            padding-left: 20px;
+            text-align: left;
+            display: flex;
+            line-height: 1.4;
+            margin:0;
+            font-size: 8px;
+            font-weight: 400;
+            transform: translateY(35%);
+        }
+
+        &::before{
+        content: "";
+        position: absolute;
+        background: $grey;
+        width: 40px;
+        border-radius: 10px;
+        height: 40px;
+        opacity: 0.25;
+        z-index: 1;
+        top:50%;
+        transform: translateY(-50%);
+        left:-9px;
+       }
+        img{
+            width: 20px;
+            position: relative;
+            z-index: 0;
+        }
+
+    }
+
+    &_content_images{
+
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        position: relative;
+        margin-right: 50px;
+        align-items: flex-start;
+        
+        .hero_content-image1{
+            img{
+                position: relative;
+                background:$magenta;
+                border-radius: 90px;
+                width: 80%;
+                z-index: 1;
+                margin-bottom: 10px;
+                }  
+        }
+
+        .hero_content-image2{
+            img{
+                position: relative;
+                background:$blue;
+                border-radius: 90px;
+                   width: 80%;
+                z-index: 1;
+                }  
+        }
+
+        .hero_content-image3{
+            img{
+                position: relative;
+                background:$yellow;
+                width: 80%;
+                border-radius: 90px;
+                top:70px;
+                z-index: 1;                
+                }  
+        }
+
+        .hero_content-image4{
+            img{
+                position: relative;
+                background:$pink;
+                border-radius: 90px;
+                width: 80%;
+                z-index: 1;
+                }  
+        }
+
+        .hero_content-image5{
+            align-self: flex-start;
+            img{
+                position: relative;
+                background:$orange;
+                border-radius: 90px;
+                width: 80%;
+                top:-120px;
+                z-index: 1;
+                }  
+        }
+
+        }
+
+    }
+
+    .hero_content_images-circles{
+    position: relative;
+    z-index: 0;
+    
+
+
+
+        }
+
+.hero_content_images-circles{
+    position: relative;
+    z-index: 0;
+    
+
+    .circle_big{
+        position: absolute;
+        top:-700px;
+        left:700px;
+        z-index: 0;
+        width: 100%;
+    }
+
+    .circle_small{
+        position: absolute;
+        top:-800px;
+        left:600px;
+        z-index: 1;
+    }
+
+}
+
